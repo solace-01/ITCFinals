@@ -1,375 +1,373 @@
-/* =========================================================
-   ECO-DRIVE COMMUNITY PORTAL | External stylesheet
-   Palette: primary pink #d94f8b, background cream #fffaf7,
-   accent sage #6f8c75 (plus tints and ink text colors)
-   ========================================================= */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join the Eco-Drive community initiative. Volunteer, learn, and help build a cleaner, greener community.">
+  <meta name="theme-color" content="#d94f8b">
+  <title>Eco-Drive | Small Actions, Greener Tomorrow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-:root {
-  --pink-900: #96345f;
-  --pink-700: #c6417d;
-  --pink-600: #d94f8b;
-  --pink-300: #f3a9c8;
-  --pink-200: #f8cddd;
-  --pink-100: #fdebf3;
-  --cream: #fffaf7;
-  --white: #ffffff;
-  --ink: #382b33;
-  --muted: #786b73;
-  --sage: #6f8c75;
-  --line: #f0dce5;
-  --tint: #fff2f7;
-  --shadow: 0 18px 55px rgba(130, 54, 88, 0.1);
-  --radius-lg: 28px;
-  --radius-md: 18px;
-  --ease: 180ms ease;
-}
+  <!-- Header & navigation -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Eco-Drive home">
+        <img class="brand-mark" src="assets/logo.svg" alt="">
+        <span>eco<span class="brand-accent">drive</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#media">Campaign</a></li>
+        <li><a class="nav-cta" href="#register">Join us</a></li>
+      </ul>
+    </nav>
+  </header>
 
-/* Reset & base */
-* { box-sizing: border-box; margin: 0; padding: 0; }
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> LOCAL COMMUNITY • BIG IMPACT</p>
+          <h1 id="hero-title">Small actions.<br><span>Greener</span> tomorrow.</h1>
+          <p class="hero-description">
+            Let's make our barangay cleaner, healthier, and more sustainable.
+            Join neighbors and students who are turning simple everyday actions
+            into a positive change for our community.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#register">Become a volunteer <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Discover our mission <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="icon-badge" aria-hidden="true">♡</span>
+            <p><strong>Every little effort matters.</strong><br>Start where you are. Help make a difference.</p>
+          </div>
+        </div>
 
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        <div class="hero-visual">
+          <figure class="poster-frame">
+            <span class="poster-label">OUR COMMUNITY CAMPAIGN</span>
+            <img src="assets/eco-drive-poster.svg" alt="Eco-Drive 'Keep it Green' campaign poster: Reduce, Reuse, Recycle">
+            <figcaption>Our Eco-Drive awareness poster</figcaption>
+          </figure>
+          <div class="floating-sticker sticker-top" aria-hidden="true">🌱 Grow good habits</div>
+          <div class="floating-sticker sticker-bottom" aria-hidden="true">♡ Be part of the change</div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>CARE FOR OUR HOME</span>
+        <span class="hero-line"></span>
+        <span>ONE COMMUNITY, ONE PLANET</span>
+      </div>
+    </section>
 
-body {
-  background: var(--cream);
-  color: var(--ink);
-  font-family: "Trebuchet MS", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.7;
-  text-align: left;
-}
+    <!-- Campaign focus strip -->
+    <section class="impact-strip" aria-label="Our campaign focus">
+      <div class="container impact-grid">
+        <p><span aria-hidden="true">♻</span> Responsible waste habits</p>
+        <p><span aria-hidden="true">🌿</span> Greener shared spaces</p>
+        <p><span aria-hidden="true">♡</span> Stronger community action</p>
+      </div>
+    </section>
 
-img, video { display: block; max-width: 100%; }
-a { color: inherit; text-decoration: none; }
-button, input, select, textarea { font: inherit; }
-:focus-visible { outline: 3px solid var(--pink-700); outline-offset: 4px; }
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">WHY ECO-DRIVE?</p>
+          <h2 class="section-title" id="about-title">A cleaner place starts <span>with us.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Eco-Drive is a local community service and sustainability initiative
+            that encourages people to take part in practical environmental activities.
+            Through clean-up drives, waste segregation, and awareness campaigns,
+            we can work together toward a healthier neighborhood.
+          </p>
+          <p class="soft-text">
+            Our goal is simple: make it easier for everyone to learn, participate,
+            and build habits that care for the environment.
+          </p>
+          <a class="text-link" href="#activities">Explore our activities <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="container card-row">
+        <article class="card value-card">
+          <span class="icon-badge" aria-hidden="true">♻</span>
+          <h3>Reduce waste</h3>
+          <p>Practice proper waste segregation and choose reusable items whenever possible.</p>
+        </article>
+        <article class="card value-card">
+          <span class="icon-badge" aria-hidden="true">🌱</span>
+          <h3>Restore nature</h3>
+          <p>Help care for shared spaces through clean-ups and simple planting activities.</p>
+        </article>
+        <article class="card value-card">
+          <span class="icon-badge" aria-hidden="true">♡</span>
+          <h3>Inspire others</h3>
+          <p>Share useful information and encourage friends and neighbors to participate.</p>
+        </article>
+      </div>
+    </section>
 
-h1, h2, h3 { line-height: 1.1; }
+    <!-- Activities & schedule -->
+    <section class="section tinted" id="activities" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">GET INVOLVED</p>
+            <h2 class="section-title" id="activities-title">Find your way to <span>make an impact.</span></h2>
+          </div>
+          <p class="section-intro">Choose an activity that fits your time and interests. Every helping hand counts.</p>
+        </div>
 
-.container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
-.section { padding: 104px 0; }
-.tinted { background: var(--tint); }
-.eyebrow { margin-bottom: 17px; color: var(--pink-700); font-size: 0.72rem; font-weight: 900; letter-spacing: 2px; }
-.section-title { max-width: 650px; font-size: clamp(2.25rem, 4vw, 3.45rem); letter-spacing: -2px; }
-.section-title span, .hero h1 span { color: var(--pink-600); }
+        <div class="card-row">
+          <article class="card activity-card">
+            <div class="activity-art art-one" aria-hidden="true"><span>🧤</span><small>01 / CLEAN</small></div>
+            <div class="activity-content">
+              <p class="card-kicker">COMMUNITY CARE</p>
+              <h3>Neighborhood Clean-up</h3>
+              <p>Help collect litter and keep common areas welcoming and safe.</p>
+              <a href="#register" class="card-link">Volunteer for this <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card activity-card">
+            <div class="activity-art art-two" aria-hidden="true"><span>🌿</span><small>02 / GROW</small></div>
+            <div class="activity-content">
+              <p class="card-kicker">GREEN SPACES</p>
+              <h3>Plant &amp; Care Day</h3>
+              <p>Take part in planting and caring for greenery in shared spaces.</p>
+              <a href="#register" class="card-link">Volunteer for this <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card activity-card">
+            <div class="activity-art art-three" aria-hidden="true"><span>♻️</span><small>03 / LEARN</small></div>
+            <div class="activity-content">
+              <p class="card-kicker">SMARTER HABITS</p>
+              <h3>Waste-Sorting Workshop</h3>
+              <p>Learn practical ways to separate waste and reduce what we throw away.</p>
+              <a href="#register" class="card-link">Volunteer for this <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
 
-.skip-link {
-  position: absolute;
-  top: -60px;
-  left: 16px;
-  z-index: 1000;
-  padding: 10px 16px;
-  color: var(--white);
-  background: var(--pink-900);
-  border-radius: 8px;
-}
-.skip-link:focus { top: 12px; }
+        <div class="card schedule-wrap" id="schedule">
+          <div class="schedule-heading">
+            <div>
+              <p class="eyebrow">PLAN AHEAD</p>
+              <h3>Volunteer shift schedule</h3>
+            </div>
+            <span class="schedule-tag">SAMPLE SCHEDULE</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption>Sample Eco-Drive volunteer activities and suggested shifts. Update the schedule with confirmed details.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Activity</th>
+                  <th scope="col">Suggested day</th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Meeting area</th>
+                  <th scope="col">Volunteers needed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Neighborhood clean-up</th>
+                  <td>Saturday</td>
+                  <td>7:00–9:00 AM</td>
+                  <td>Community hall</td>
+                  <td>10–15</td>
+                </tr>
+                <tr>
+                  <th scope="row">Plant &amp; care day</th>
+                  <td>Sunday</td>
+                  <td>8:00–10:00 AM</td>
+                  <td>Community garden</td>
+                  <td>8–12</td>
+                </tr>
+                <tr>
+                  <th scope="row">Waste-sorting workshop</th>
+                  <td>Saturday</td>
+                  <td>1:00–3:00 PM</td>
+                  <td>Covered court</td>
+                  <td>5–8 helpers</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Note: These are sample details for the project. Confirm actual dates, times, and locations with your community organizer.</p>
+        </div>
+      </div>
+    </section>
 
-/* Shared components */
-.card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  transition: transform var(--ease), box-shadow var(--ease);
-}
-.card:hover { box-shadow: var(--shadow); }
-.value-card:hover, .activity-card:hover { transform: translateY(-5px); }
+    <!-- Resources -->
+    <section class="section" id="resources" aria-labelledby="resources-title">
+      <div class="container split resources-split">
+        <div class="side-copy">
+          <p class="eyebrow">BE PREPARED</p>
+          <h2 class="section-title" id="resources-title">A little preparation goes a <span>long way.</span></h2>
+          <p>Here are sample materials that can help make each activity organized and safe. Coordinate with your team before bringing supplies.</p>
+          <p><a class="text-link" href="https://www.epa.gov/recycle" target="_blank" rel="noopener">Read the EPA guide to reducing, reusing &amp; recycling <span aria-hidden="true">↗</span></a></p>
+          <div class="note-box">
+            <span aria-hidden="true">✦</span>
+            <p><strong>Volunteer tip</strong><br>Bring a reusable water bottle, wear comfortable clothes, and follow the activity leader's safety instructions.</p>
+          </div>
+        </div>
+        <ol class="resource-list">
+          <li class="resource-item">
+            <span class="resource-number">01</span>
+            <div><h3>Clean-up supplies</h3><p>Reusable gloves, litter pickers, sacks, and cleaning tools.</p></div>
+          </li>
+          <li class="resource-item">
+            <span class="resource-number">02</span>
+            <div><h3>Planting materials</h3><p>Seedlings, gardening tools, soil, and watering containers.</p></div>
+          </li>
+          <li class="resource-item">
+            <span class="resource-number">03</span>
+            <div><h3>Workshop materials</h3><p>Waste labels, sample containers, posters, and information sheets.</p></div>
+          </li>
+          <li class="resource-item">
+            <span class="resource-number">04</span>
+            <div><h3>Volunteer essentials</h3><p>Reusable water bottles, hats, comfortable shoes, and first-aid supplies managed by organizers.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-.card-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 22px; }
-.card-row .card { flex: 1 1 240px; }
+    <!-- Campaign media -->
+    <section class="section tinted" id="media" aria-labelledby="media-title">
+      <div class="container split media-split">
+        <div class="side-copy">
+          <p class="eyebrow">SPREAD THE WORD</p>
+          <h2 class="section-title" id="media-title">Good habits are <span>worth sharing.</span></h2>
+          <p>Use this space to feature an environmental awareness video, campaign clip, or presentation from your group.</p>
+          <ul class="media-points">
+            <li><span aria-hidden="true">✓</span> Share practical waste-reduction tips</li>
+            <li><span aria-hidden="true">✓</span> Encourage responsible daily habits</li>
+            <li><span aria-hidden="true">✓</span> Invite others to join community activities</li>
+          </ul>
+        </div>
+        <div class="card video-card">
+          <!-- To add a video, put it in assets/ and uncomment the <source> line below. -->
+          <video controls preload="metadata" poster="assets/eco-drive-poster.svg"
+                 aria-label="Eco-Drive environmental awareness video placeholder">
+            <!-- <source src="assets/eco-awareness.mp4" type="video/mp4"> -->
+            Your browser does not support the video element.
+          </video>
+          <div class="video-caption">
+            <span class="icon-badge" aria-hidden="true">▶</span>
+            <div><strong>Eco-awareness feature</strong><p>Insert your campaign video in the HTML code.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-.icon-badge {
-  --size: 43px;
-  display: grid;
-  flex: none;
-  width: var(--size);
-  height: var(--size);
-  place-items: center;
-  color: var(--pink-700);
-  background: var(--pink-100);
-  border-radius: 50%;
-  font-size: 1.35rem;
-}
+    <!-- Volunteer registration -->
+    <section class="section" id="register" aria-labelledby="register-title">
+      <div class="container split register-split">
+        <div class="side-copy">
+          <p class="eyebrow">YOUR COMMUNITY NEEDS YOU</p>
+          <h2 class="section-title" id="register-title">Ready to make a <span>difference?</span></h2>
+          <p>Sign up to express your interest in an Eco-Drive activity. The organizers can contact you with confirmed details.</p>
+          <div class="note-box">
+            <span aria-hidden="true">♡</span>
+            <p><strong>One step is all it takes.</strong><br>Complete the form and choose how you'd like to help.</p>
+          </div>
+        </div>
 
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 52px;
-  padding: 13px 22px;
-  color: var(--white);
-  background: var(--pink-600);
-  border: 0;
-  border-radius: 999px;
-  box-shadow: 0 10px 25px rgba(217, 79, 139, 0.23);
-  font-weight: 800;
-  cursor: pointer;
-  transition: transform var(--ease), background var(--ease), box-shadow var(--ease);
-}
-.button:hover { transform: translateY(-2px); background: var(--pink-900); box-shadow: 0 12px 28px rgba(150, 52, 95, 0.22); }
+        <form class="card signup-form" action="#" method="post">
+          <fieldset>
+            <legend class="eyebrow">VOLUNTEER REGISTRATION</legend>
+            <h3>Let's get you involved.</h3>
+            <p class="form-hint">Fields marked with * are required.</p>
 
-.text-link { color: var(--pink-900); font-size: 0.9rem; font-weight: 900; }
-.text-link span { margin-left: 5px; }
-a.text-link:hover, .card-link:hover, .back-top:hover { text-decoration: underline; }
+            <div class="form-row">
+              <div class="form-field">
+                <label for="full-name">Full name *</label>
+                <input type="text" id="full-name" name="full-name" autocomplete="name"
+                       placeholder="e.g. Alex Santos" required minlength="2" maxlength="60">
+              </div>
+              <div class="form-field">
+                <label for="email">Email address *</label>
+                <input type="email" id="email" name="email" autocomplete="email"
+                       placeholder="you@example.com" required maxlength="80">
+              </div>
+            </div>
 
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
-.side-copy > p:not(.eyebrow) { margin-top: 22px; color: var(--muted); }
+            <div class="form-row">
+              <div class="form-field">
+                <label for="phone">Contact number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                       placeholder="09XX XXX XXXX" pattern="[0-9+\-\s()]{7,20}" maxlength="20">
+              </div>
+              <div class="form-field">
+                <label for="activity-date">Preferred date *</label>
+                <input type="date" id="activity-date" name="activity-date" required>
+              </div>
+            </div>
 
-.note-box { display: flex; gap: 14px; margin-top: 32px; padding: 18px; background: var(--pink-100); border-radius: 12px; }
-.note-box > span { color: var(--pink-700); font-size: 1.5rem; }
-.note-box p { margin: 0; color: var(--muted); font-size: 0.82rem; }
-.note-box strong { color: var(--pink-900); }
+            <div class="form-field">
+              <label for="activity-choice">Activity you'd like to join *</label>
+              <select id="activity-choice" name="activity-choice" required>
+                <option value="">Select an activity</option>
+                <option value="clean-up">Neighborhood clean-up</option>
+                <option value="planting">Plant &amp; care day</option>
+                <option value="workshop">Waste-sorting workshop</option>
+                <option value="any">Any available activity</option>
+              </select>
+            </div>
 
-/* Header & navigation */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255, 250, 247, 0.94);
-  border-bottom: 1px solid rgba(240, 220, 229, 0.8);
-  backdrop-filter: blur(14px);
-}
+            <fieldset class="form-field">
+              <legend>Availability *</legend>
+              <div class="radio-options">
+                <label for="morning"><input type="radio" id="morning" name="availability" value="morning" required> Morning</label>
+                <label for="afternoon"><input type="radio" id="afternoon" name="availability" value="afternoon"> Afternoon</label>
+                <label for="flexible"><input type="radio" id="flexible" name="availability" value="flexible"> Flexible</label>
+              </div>
+            </fieldset>
 
-.navbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; min-height: 78px; }
+            <div class="form-field">
+              <label for="message">Message or skills you can share</label>
+              <textarea id="message" name="message" rows="4" maxlength="500"
+                        placeholder="Tell us how you'd like to help (optional)."></textarea>
+            </div>
 
-.brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 1.4rem; font-weight: 900; letter-spacing: -1px; }
-.brand-mark { width: 36px; height: 36px; }
-.brand-accent { color: var(--pink-600); }
-.site-footer .brand { color: var(--white); }
+            <label class="consent-label" for="consent">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>I agree to be contacted about this volunteer activity. *</span>
+            </label>
 
-.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; list-style: none; }
-nav a { color: var(--muted); font-size: 0.91rem; font-weight: 700; transition: color var(--ease); }
-nav a:hover, nav a:focus { color: var(--pink-700); }
-.brand:hover { color: var(--ink); }
-.nav-links .nav-cta { padding: 11px 20px; color: var(--white); background: var(--pink-600); border-radius: 999px; }
-.nav-links .nav-cta:hover { color: var(--white); background: var(--pink-900); }
+            <button class="button submit-button" type="submit">Send volunteer interest <span aria-hidden="true">↗</span></button>
+            <p class="form-disclaimer">Demo form: this project does not send or store submissions. Connect a form service or backend to receive real registrations.</p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
 
-/* Hero */
-.hero {
-  position: relative;
-  overflow: hidden;
-  padding-top: 88px;
-  padding-bottom: 34px;
-  background:
-    radial-gradient(circle at 88% 12%, rgba(248, 205, 221, 0.55), transparent 25%),
-    linear-gradient(135deg, #fffaf7 0%, #fff2f7 100%);
-}
+    <!-- Closing reminder -->
+    <aside class="closing-banner" aria-label="Eco-Drive reminder">
+      <div class="container closing-content">
+        <span aria-hidden="true">✿</span>
+        <p>Let's leave our community <strong>better than we found it.</strong></p>
+        <a href="#home" class="back-top">Back to top ↑</a>
+      </div>
+    </aside>
+  </main>
 
-.hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; align-items: center; gap: 70px; }
-.eyebrow-dot { display: inline-block; width: 8px; height: 8px; margin-right: 7px; background: var(--pink-600); border-radius: 50%; }
-.hero h1 { max-width: 650px; font-size: clamp(3.1rem, 6.2vw, 5.4rem); line-height: 0.99; letter-spacing: -4px; }
-.hero-description { max-width: 550px; margin-top: 25px; color: var(--muted); font-size: 1.03rem; }
-.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 32px; }
-
-.hero-note { display: flex; align-items: center; gap: 13px; margin-top: 46px; }
-.hero-note p { color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
-.hero-note strong { color: var(--ink); }
-
-.hero-visual { position: relative; width: 100%; max-width: 470px; justify-self: center; }
-
-.poster-frame {
-  padding: 13px;
-  background: var(--white);
-  border: 1px solid rgba(217, 79, 139, 0.12);
-  border-radius: 25px;
-  box-shadow: var(--shadow);
-  transform: rotate(2deg);
-}
-.poster-frame img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--pink-100); border-radius: 16px; }
-.poster-label { display: block; padding: 7px 4px 12px; color: var(--pink-700); font-size: 0.65rem; font-weight: 900; letter-spacing: 1.6px; text-align: center; }
-.poster-frame figcaption { padding: 11px 4px 2px; color: var(--muted); font-size: 0.72rem; text-align: center; }
-
-.floating-sticker {
-  position: absolute;
-  padding: 11px 15px;
-  color: var(--pink-900);
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  box-shadow: 0 8px 25px rgba(130, 54, 88, 0.12);
-  font-size: 0.72rem;
-  font-weight: 900;
-}
-.sticker-top { top: 14%; left: -52px; transform: rotate(-7deg); }
-.sticker-bottom { right: -30px; bottom: 13%; transform: rotate(5deg); }
-
-.hero-bottom { display: flex; align-items: center; gap: 18px; margin-top: 76px; color: #a18d97; font-size: 0.63rem; font-weight: 900; letter-spacing: 2px; }
-.hero-line { width: 60px; height: 1px; background: var(--pink-300); }
-
-/* Impact strip */
-.impact-strip { padding: 23px 0; color: var(--pink-900); background: var(--pink-100); }
-.impact-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
-.impact-grid p { font-size: 0.86rem; font-weight: 800; }
-.impact-grid span { margin-right: 8px; color: var(--pink-600); font-size: 1.1rem; }
-
-/* About */
-.about-copy { padding-top: 30px; color: var(--muted); }
-.about-copy p + p { margin-top: 16px; }
-.about-copy .text-link { display: inline-block; margin-top: 23px; }
-.soft-text { color: #968690; font-size: 0.92rem; }
-
-#about .card-row { gap: 20px; margin-top: 65px; }
-.value-card { padding: 28px; }
-.value-card .icon-badge { --size: 48px; border-radius: 15px; font-size: 1.4rem; }
-.value-card h3 { margin: 18px 0 8px; font-size: 1.08rem; }
-.value-card p { color: var(--muted); font-size: 0.88rem; }
-
-/* Activities & schedule */
-.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 42px; }
-.section-intro { max-width: 340px; color: var(--muted); font-size: 0.92rem; }
-
-.activity-card { overflow: hidden; }
-.activity-art { position: relative; display: flex; align-items: center; justify-content: center; min-height: 180px; }
-.activity-art > span { font-size: 4rem; filter: drop-shadow(0 8px 9px rgba(80, 40, 60, 0.1)); }
-.activity-art small { position: absolute; top: 16px; left: 18px; color: var(--pink-900); font-size: 0.65rem; font-weight: 900; letter-spacing: 1.5px; }
-.art-one { background: linear-gradient(135deg, #f8cddd, #fdebf3); }
-.art-two { background: linear-gradient(135deg, #e5efdf, #f5f5e9); }
-.art-three { background: linear-gradient(135deg, #fbe5ee, #f8cddd); }
-
-.activity-content { padding: 24px; }
-.card-kicker { color: var(--pink-700); font-size: 0.65rem; font-weight: 900; letter-spacing: 1.5px; }
-.activity-content h3 { margin: 7px 0 9px; font-size: 1.2rem; }
-.activity-content > p:not(.card-kicker) { min-height: 72px; color: var(--muted); font-size: 0.87rem; }
-.card-link { display: inline-block; margin-top: 15px; color: var(--pink-900); font-size: 0.84rem; font-weight: 900; }
-
-#schedule { margin-top: 70px; padding: 30px; border-radius: var(--radius-lg); box-shadow: 0 12px 35px rgba(130, 54, 88, 0.05); }
-.schedule-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
-.schedule-heading .eyebrow { margin-bottom: 5px; }
-.schedule-heading h3 { font-size: 1.5rem; }
-.schedule-tag { padding: 7px 12px; color: var(--pink-900); background: var(--pink-100); border-radius: 99px; font-size: 0.65rem; font-weight: 900; letter-spacing: 1px; }
-
-.table-scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; text-align: left; }
-caption { padding: 0 0 12px; color: var(--muted); font-size: 0.77rem; text-align: left; }
-th, td { padding: 15px 13px; border-bottom: 1px solid var(--line); font-size: 0.82rem; white-space: nowrap; }
-thead th { color: var(--pink-900); background: #fff5f9; font-size: 0.72rem; letter-spacing: 0.3px; }
-tbody th { color: var(--ink); font-weight: 800; }
-tbody td { color: var(--muted); }
-tbody tr:hover { background: var(--tint); }
-.table-note { margin-top: 14px; color: #9a8791; font-size: 0.75rem; }
-
-/* Resources */
-.resources-split { grid-template-columns: 0.85fr 1.15fr; gap: 90px; }
-.resource-list { list-style: none; border-top: 1px solid var(--line); }
-.resource-item { display: flex; gap: 23px; padding: 23px 0; border-bottom: 1px solid var(--line); }
-.resource-number { color: var(--pink-600); font-size: 0.78rem; font-weight: 900; }
-.resource-item h3 { margin-bottom: 4px; font-size: 1.05rem; }
-.resource-item p { color: var(--muted); font-size: 0.85rem; }
-
-/* Media */
-.media-split { grid-template-columns: 0.85fr 1.15fr; align-items: center; gap: 75px; }
-.media-points { display: grid; gap: 12px; margin-top: 25px; color: var(--pink-900); font-size: 0.88rem; font-weight: 800; list-style: none; }
-.media-points span { margin-right: 8px; color: var(--sage); }
-
-.video-card { overflow: hidden; padding: 12px; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
-.video-card video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: linear-gradient(135deg, #f8cddd, #fdebf3); border-radius: 17px; }
-.video-caption { display: flex; align-items: center; gap: 13px; padding: 15px 8px 5px; }
-.video-caption .icon-badge { --size: 40px; color: var(--white); background: var(--pink-600); font-size: 0.8rem; }
-.video-caption strong { font-size: 0.9rem; }
-.video-caption p { color: var(--muted); font-size: 0.75rem; }
-
-/* Volunteer registration form */
-#register { background: radial-gradient(circle at 5% 85%, rgba(248, 205, 221, 0.42), transparent 25%), var(--cream); }
-.register-split { grid-template-columns: 0.8fr 1.2fr; align-items: start; gap: 75px; }
-.register-split .side-copy { position: sticky; top: 115px; }
-
-.signup-form { padding: 35px; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
-fieldset { min-width: 0; border: 0; }
-.signup-form > fieldset > legend { margin-bottom: 7px; padding: 0; }
-.signup-form h3 { font-size: 1.65rem; }
-.form-hint { margin-bottom: 25px; color: var(--muted); font-size: 0.78rem; }
-
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
-.form-field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 18px; }
-.form-field label, .form-field legend { color: var(--ink); font-size: 0.8rem; font-weight: 800; }
-
-input, select, textarea {
-  width: 100%;
-  min-height: 48px;
-  padding: 12px 14px;
-  color: var(--ink);
-  background: #fffafd;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  font-size: 0.85rem;
-  transition: border-color 160ms ease, box-shadow 160ms ease;
-}
-textarea { min-height: 110px; resize: vertical; }
-input:focus, select:focus, textarea:focus { border-color: var(--pink-600); outline: none; box-shadow: 0 0 0 3px rgba(217, 79, 139, 0.12); }
-
-.radio-options { display: flex; flex-wrap: wrap; gap: 18px; padding-top: 4px; }
-.radio-options label, .consent-label { display: flex; align-items: center; gap: 7px; color: var(--muted); font-weight: 600; }
-input[type="radio"], input[type="checkbox"] { flex: none; width: 17px; min-height: 17px; accent-color: var(--pink-600); }
-.consent-label { align-items: flex-start; gap: 10px; margin: 3px 0 22px; font-size: 0.78rem; font-weight: 400; }
-.consent-label input { margin-top: 3px; }
-
-.submit-button { width: 100%; }
-.form-disclaimer { margin-top: 12px; color: #9a8791; font-size: 0.7rem; text-align: center; }
-
-/* Closing banner & footer */
-.closing-banner { padding: 24px 0; color: var(--pink-900); background: var(--pink-200); }
-.closing-content { display: flex; align-items: center; gap: 15px; }
-.closing-content > span { font-size: 1.7rem; }
-.closing-content p { flex: 1; }
-.back-top { font-size: 0.8rem; font-weight: 900; }
-
-.site-footer { padding: 36px 0; color: #f9eaf0; background: var(--ink); }
-.footer-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
-.footer-content p { color: #d4bbc7; font-size: 0.78rem; }
-.footer-content .copyright { width: 100%; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.13); font-size: 0.7rem; text-align: center; }
-
-/* Responsive: tablet & mobile */
-@media (max-width: 768px) {
-  .container { width: min(100% - 36px, 560px); }
-  .section { padding: 70px 0; }
-  .site-header { position: static; }
-
-  .navbar { flex-direction: column; align-items: stretch; gap: 8px; padding: 14px 0; }
-  .nav-links { flex-direction: column; align-items: stretch; gap: 0; }
-  nav a { display: block; padding: 10px 5px; }
-  .brand { padding: 0; }
-  .nav-links .nav-cta { margin-top: 7px; text-align: center; }
-
-  .hero { padding-top: 62px; }
-  .hero-grid, .split, .resources-split, .media-split, .register-split, .form-row { grid-template-columns: 1fr; }
-  .hero-grid { gap: 50px; }
-  .split { gap: 45px; }
-  .hero h1 { font-size: clamp(3rem, 13vw, 4.5rem); letter-spacing: -3px; }
-  .section-title { font-size: 2.1rem; }
-  .hero-visual { width: min(88%, 420px); }
-  .sticker-top { left: -18px; }
-  .sticker-bottom { right: -12px; }
-  .hero-bottom { margin-top: 55px; font-size: 0.55rem; letter-spacing: 1px; }
-
-  .impact-grid, .card-row { flex-direction: column; }
-  .impact-grid { gap: 10px; }
-  .card-row .card { flex: none; }
-  .section-heading { display: block; }
-  .section-intro { margin-top: 18px; }
-  .activity-content > p:not(.card-kicker) { min-height: 0; }
-
-  #schedule { margin-top: 48px; padding: 20px 16px; }
-  .schedule-heading { flex-direction: column; align-items: flex-start; }
-  th, td { padding: 12px 10px; }
-
-  .register-split .side-copy { position: static; }
-  .signup-form { padding: 25px 20px; }
-  .form-row { gap: 0; }
-
-  .closing-content { flex-wrap: wrap; align-items: flex-start; }
-  .closing-content p { flex-basis: calc(100% - 50px); }
-  .back-top { margin-left: 49px; }
-  .footer-content { flex-direction: column; text-align: center; }
-}
-
-@media (max-width: 390px) {
-  .container { width: calc(100% - 28px); }
-  .hero-actions { flex-direction: column; align-items: flex-start; gap: 17px; }
-  .floating-sticker { padding: 8px 10px; font-size: 0.62rem; }
-  .signup-form { padding: 22px 15px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; }
-}
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#home"><img class="brand-mark" src="assets/logo.svg" alt=""><span>eco<span class="brand-accent">drive</span></span></a>
+      <p>Small actions. Greener tomorrow.</p>
+      <p class="copyright">&copy; 2026 Eco-Drive Community Initiative. School project concept.</p>
+    </div>
+  </footer>
+</body>
+</html>

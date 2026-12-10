@@ -1,4 +1,4 @@
-/* Primary #d94f8b, Background #fffaf7, Accent #6f8c75 
+/* Primary #d94f8b, Background #fffaf7, Accent #6f8c75
 */
 
 * {
@@ -535,6 +535,7 @@ tbody tr:nth-child(even) {
 }
 
 fieldset {
+  min-width: 0;
   border: 0;
 }
 
@@ -685,6 +686,7 @@ footer a {
 
   .col, .card {
     flex: none;
+    min-width: 0;
   }
 
   .row {
@@ -723,6 +725,7 @@ footer a {
   }
 
   .hero-bottom {
+    flex-wrap: wrap;
     margin-top: 2rem;
     justify-content: center;
     text-align: center;
